@@ -26,3 +26,5 @@ Requerimientos Funcionales y no Funcionales
 | 3 | Evitar la pérdida de datos mediante mecanismos de respaldo.|
 | 4 | Debe de ser compatible con los principales navegadores |
 | 5 | La interfaz debe ser intuitiva y fácil de usar. |
+| 6 | La información debe ser precisa y actualizada, con control de entradas duplicadas o errores. |
+| 7 |  | 
