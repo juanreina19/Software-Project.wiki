@@ -1,2 +1,2 @@
-|#| Atributos de calidad
+| # | Atributos de calidad |
 
