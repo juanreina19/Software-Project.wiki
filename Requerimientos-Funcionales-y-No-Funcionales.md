@@ -25,4 +25,4 @@ Requerimientos Funcionales y no Funcionales
 | 2 | El sistema debe permitir la gestión de un número creciente de estudiantes sin pérdida significativa de rendimiento. |
 | 3 | Evitar la pérdida de datos mediante mecanismos de respaldo.|
 | 4 | Debe de ser compatible con los principales navegadores |
-| 5 |  |
+| 5 | La interfaz debe ser intuitiva y fácil de usar. |
