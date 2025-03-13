@@ -9,4 +9,3 @@
 | **Seguridad**         | - **Protección de la información**: El sistema debe proteger los datos personales de los estudiantes y evitar accesos no autorizados.                        |
 |                      | - **Control de acceso**: Solo usuarios autorizados deben poder modificar o consultar información sensible.                                                   
 | **Flexibilidad**      | - **Criterios de ordenación personalizables**: El sistema debe permitir ordenar a los estudiantes según diferentes criterios de manera flexible.              |
-|                      | - **Adaptabilidad a nuevos requisitos**: Debe ser capaz de integrar nuevos atributos o funciones sin dificultades.                                          |
