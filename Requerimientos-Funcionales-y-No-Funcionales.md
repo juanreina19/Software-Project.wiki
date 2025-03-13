@@ -18,11 +18,11 @@ Requerimientos Funcionales y no Funcionales
 
 
 ## Requerimientos No Funcionales
-### RNF
+### 📌 RNF
 | # | Descripción |
 |-|-|
 | 1 | Las búsquedas y ordenamientos deben ejecutarse en menos de 3 segundos para una lista de hasta 1,000 estudiantes. |
 | 2 | El sistema debe permitir la gestión de un número creciente de estudiantes sin pérdida significativa de rendimiento. |
 | 3 | Evitar la pérdida de datos mediante mecanismos de respaldo.|
 | 4 | Debe de ser compatible con los principales navegadores |
-| 5 ||
+| 5 |  |
