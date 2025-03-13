@@ -1,4 +1,4 @@
-| **Atributo**         | **Descripción**                                                                                                                                           |
+| **Atributo**         | **Descripción**                                                                                                                              |
 |-|-|
 | **Rendimiento**       | - **Búsqueda rápida**: La capacidad para encontrar estudiantes rápidamente según diferentes criterios (nombre y edad) es esencial. Esto implica que las búsquedas sean eficientes incluso a medida que crece el número de estudiantes en la base de datos.               |
 |                      | - **Escalabilidad**: El sistema debe manejar un número creciente de estudiantes sin afectar el rendimiento.                                                 |
