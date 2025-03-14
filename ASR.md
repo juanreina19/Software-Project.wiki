@@ -27,7 +27,7 @@ Organización del código en módulos independientes, permitiendo la evolución 
 Implementación de autenticación y autorización basada en roles (JWT o OAuth).
 Cifrado de datos sensibles en la base de datos.
 Protección contra ataques de inyección SQL y validación de entrada para evitar vulnerabilidades.
-# 5. Disponibilidad y Confiabilidad
+## 5. Disponibilidad y Confiabilidad
 * Descripción: El sistema debe estar disponible al menos el 99.9% del tiempo.
 * Impacto en la Arquitectura:
 
