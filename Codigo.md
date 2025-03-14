@@ -34,6 +34,7 @@ estudiantes = []`
 2. Buscar
 3. Ordenar
 4. Salir
+
 Opción: 1
 Nombre: Carlos
 Edad: 22
