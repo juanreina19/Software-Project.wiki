@@ -35,11 +35,3 @@ estudiantes = []`
 3. Ordenar
 4. Salir
 
-Opción: 1
-Nombre: Carlos
-Edad: 22
-
-Opción: 3
-Ordenar por (nombre/edad): edad
-Orden inverso? (s/n): n
-[{'nombre': 'Carlos', 'edad': 22}]
